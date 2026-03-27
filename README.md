@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Johnny H.T Nguyen</h1>
 <h3 align="center">I'm a 22 year old Robotics and intelligent system bachelor student at University of Oslo</h3>
 
-- 👨‍💻 Subjects i currently have for V26:<br>
+- 👨‍💻 Subjects:<br>
           - **IN1030 – Systemer, krav og konsekvenser**<br>
           - **IN2140 – Introduksjon til operativsystemer og datakommunikasjon**<br>
           - **IN1160 – Introduksjon til maskinlæring**<br>
