@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Johnny H.T Nguyen</h1>
-<h3 align="center">I'm a 22 year old Robotics and intelligent system bachelor student at University of Oslo</h3>
+<h3 align="center">I'm a 23 year old Robotics and intelligent system bachelor student at University of Oslo</h3>
 
 - 👨‍💻 Subjects:<br>
           - **IN1030 – Systemer, krav og konsekvenser**<br>
