@@ -2,9 +2,8 @@
 <h3 align="center">I'm a 23 year old Robotics and intelligent system bachelor student at University of Oslo</h3>
 
 - 👨‍💻 Subjects:<br>
-          - **IN1030 – Systemer, krav og konsekvenser**<br>
-          - **IN2140 – Introduksjon til operativsystemer og datakommunikasjon**<br>
-          - **IN1160 – Introduksjon til maskinlæring**<br>
+          - **IN3370 – Digital bildebehandling og analyse**<br>
+          - **IN2010 – Algoritmer og datastrukturer**<br>
           - **FYS1100 – Mekanikk og modellering**
 
 - 🌱 I’m currently learning **C**
